@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Researcher",
+  "description": "A smart assistant that searches YouTube for relevant content, summarizes videos, and provides audio playback of the summaries.",
+  "requestFramePermissions": []
+}
